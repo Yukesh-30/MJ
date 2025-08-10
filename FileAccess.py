@@ -1,12 +1,14 @@
 import os
 import pyttsx3
-import speech_recognition as sr # Importing the necessary libraries
+import speech_recognition as sr
 import speakModule as speak
 APP_COMMANDS = {
     "notepad": "notepad.exe",
-    "calculator": "calc.exe",  # Use calc.exe for broader compatibility, or Calculator.exe for Win10/11
+    "calculator": "calc.exe", 
     "command prompt": "start cmd",
-    "cmd": "start cmd"
+    "cmd": "start cmd",
+    "chrome": "chrome.exe",
+    "files": "explorer.exe"
 }
 def open_app(app_name):
     """Opens an application using a predefined command."""
